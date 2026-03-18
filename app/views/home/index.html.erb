@@ -1,0 +1,35 @@
+<section class="hero">
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="<%= asset_path('luxury-watch.mp4') %>" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title">Cuesta Watches</h1>
+
+    <p class="hero-text">
+      Every watch is unique, just like the style of the person who wears it.
+      Discover pieces that combine elegance, quality and personality.
+      Find the watch that best reflects who you are.
+    </p>
+  </div>
+
+</section>
+
+<section class="brands-section">
+  <div class="brands-logos">
+    <% @brands.each do |brand| %>
+      <% if brand.logo.attached? %>
+        <%= image_tag brand.logo, alt: brand.name, class: "brand-logo" %>
+      <% end %>
+    <% end %>
+  </div>
+</section>
+
+<section class="contact-section">
+  <h2>Contact</h2>
+  <p>Email: info@cuestawatches.com</p>
+  <p>Instagram: @cuestawatches</p>
+</section>
